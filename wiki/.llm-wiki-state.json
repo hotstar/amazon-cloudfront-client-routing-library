@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "last_codebase_scan_at": "2026-08-29T14:30:00Z",
+  "last_full_scan_at": "2026-08-29T14:30:00Z",
+  "last_scan_mode": "full",
+  "scan_config_hash": "sha256:7a912a6a9f09788bda8068035c0344f8289f888110eaf8669effcf33fe576109",
+  "files": {
+    "Cargo.toml": {
+      "sha256": "sha256:28a3c2282ddc5ed8fa987a7748adcabaeccee590cd562fc6c345019905af7783",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "src/bitwise.rs": {
+      "sha256": "sha256:0c038d47458a82e67b223a9e150cba013339b3d49b7db17eb416d6657ac35608",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "src/client_routing_label.rs": {
+      "sha256": "sha256:067ae79e4c855369f41c9f57957c8fdaf429d83ac78a0b7f45f018d4712abe1e",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "src/encode_decode.rs": {
+      "sha256": "sha256:306ecff8f6bd29d0a17e204fff1c29de38ab9cd3837a42014e728fb5bc9470cb",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "src/errors.rs": {
+      "sha256": "sha256:cc94d81e59083bc94d4ef8d5283b3f322f565dec3702b6898bf223e26c45e091",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "src/hash.rs": {
+      "sha256": "sha256:acb24bb68e1830cafb0a725687c703855073a3e400334a6fe44777fde6bda81d",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "src/ip.rs": {
+      "sha256": "sha256:1377d15bfa3d7ec6fd5f8ccd6f864cb95eedfab7013b444a26201fa9552f72bc",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "src/lib.rs": {
+      "sha256": "sha256:4cbfdc0f01ae99e1080dcfb488256d823f0ce051e8e43f480e648e3269bb74f3",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "tests/decode.rs": {
+      "sha256": "sha256:d8480ea3432b36d4e8a8d9c431e9d804362cbb2581f77d2c2326dd47a1335864",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    "tests/encode.rs": {
+      "sha256": "sha256:0b1c19344c5b5ee633bb6d0085f409beb01498033a0d968bb8f211618ce90dbc",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "sha256:f5bb9919650577f605eafee140ecbf3117aa543ecec8bce008c14d22fcac9ee2",
+      "last_seen_at": "2026-08-29T14:30:00Z"
+    }
+  },
+  "external_sources": {}
+}

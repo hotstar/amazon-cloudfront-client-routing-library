@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "default_for_code_changes": "skip_wiki",
+  "generated_from": ["wiki/index.md", "wiki/map.md", "wiki pages"],
+  "routes": [
+    {
+      "name": "repo-onboarding",
+      "intent": "repo-onboarding",
+      "confidence": "high",
+      "coverage": "strong",
+      "match": {
+        "keywords": ["onboard", "overview", "getting started", "introduction", "first time"],
+        "paths": ["src/**", "Cargo.toml"],
+        "symbols": []
+      },
+      "read": ["overview/system-overview.md", "engineering/how-to-set-up-the-service.md", "engineering/how-to-run-tests.md", "domains/domain-concepts.md"],
+      "reason": "New contributors should understand the library purpose, setup, and vocabulary before making changes."
+    },
+    {
+      "name": "api-contract-change",
+      "intent": "api-contract-change",
+      "confidence": "high",
+      "coverage": "strong",
+      "match": {
+        "keywords": ["encode", "decode", "api", "public function", "contract"],
+        "paths": ["src/lib.rs", "src/client_routing_label.rs", "src/encode_decode.rs"],
+        "symbols": ["encode_request_data", "decode_request_data", "DecodedClientRoutingLabel", "ClientRoutingLabel"]
+      },
+      "read": ["api/public-api.md", "data/data-models.md", "data/data-flow.md"],
+      "reason": "API contract changes should honor documented boundaries, data structures, and encoding/decoding flow."
+    },
+    {
+      "name": "architecture-change",
+      "intent": "architecture-change",
+      "confidence": "high",
+      "coverage": "strong",
+      "match": {
+        "keywords": ["architecture", "module", "component", "structure", "design"],
+        "paths": ["src/**"],
+        "symbols": ["ClientRoutingLabel", "EncodableData", "Base32"]
+      },
+      "read": ["architecture/module-structure.md", "architecture/dependencies.md", "architecture/entry-points.md"],
+      "reason": "Architecture changes should respect the module boundaries and dependency graph."
+    },
+    {
+      "name": "domain-behavior-change",
+      "intent": "domain-behavior-change",
+      "confidence": "medium",
+      "coverage": "partial",
+      "match": {
+        "keywords": ["customer", "edge case", "business rule", "routing", "client", "label"],
+        "paths": ["src/lib.rs", "src/ip.rs", "src/hash.rs"],
+        "symbols": []
+      },
+      "read": ["domains/customer-context.md", "domains/edge-cases-decided-outside-code.md"],
+      "reason": "Behavior changes affecting customer-visible label format or business rules should consult domain context."
+    },
+    {
+      "name": "operations-change",
+      "intent": "operations-change",
+      "confidence": "low",
+      "coverage": "partial",
+      "match": {
+        "keywords": ["build", "test", "ci", "release", "publish", "deploy"],
+        "paths": [".github/workflows/**", "Cargo.toml"],
+        "symbols": []
+      },
+      "read": ["engineering/build-test-deploy.md"],
+      "reason": "Changes to CI, build, or release processes should follow documented conventions."
+    }
+  ]
+}
